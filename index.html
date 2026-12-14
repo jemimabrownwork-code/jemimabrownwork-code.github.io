@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jemima Brown | Customer Success Manager</title>
+<meta name="claude:search" content="A personal portfolio website for a customer success manager. Visitors read an about page, browse four customer success case studies with slide viewers, review work experience, and find contact links. Purple and orange design with a dark hero, cards and a photo portrait; a resume site or personal landing page.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%235B2EE6'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='30' fill='%23FF8A4C'%3EJB%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#FAF7FF;--surface:#fff;--ink:#1D0F33;--muted:#5A4B73;--brand:#5B2EE6;--on-brand:#fff;--accent:#FF7A3D;--line:#E3D9F5;--mist:#EFE8FC;--hero:#1D0F33;--on-hero:#FAF7FF;
+--display:'Unbounded','Trebuchet MS',sans-serif;--body:'Hanken Grotesk',system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#150B26;--surface:#21143A;--ink:#F3ECFF;--muted:#B7A8D6;--brand:#A98BFF;--on-brand:#150B26;--accent:#FF8A4C;--line:#3A2A5E;--mist:#2A1B48;--hero:#0E0719;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#150B26;--surface:#21143A;--ink:#F3ECFF;--muted:#B7A8D6;--brand:#A98BFF;--on-brand:#150B26;--accent:#FF8A4C;--line:#3A2A5E;--mist:#2A1B48;--hero:#0E0719;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--body)}
+h1,h2,h3{font-family:var(--display);line-height:1.15;margin:0;font-weight:500}
+h1{font-size:clamp(2rem,5.6vw,3.8rem);font-weight:700;letter-spacing:-.03em}
+h2{font-size:clamp(1.5rem,3.4vw,2.2rem);letter-spacing:-.02em}
+h3{font-size:1.05rem}
+p{margin:0 0 1em;max-width:66ch}
+a{color:var(--brand)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.wrap{max-width:1040px;margin:auto;padding:0 20px}
+.bar{display:flex;align-items:center;gap:16px;padding:12px 20px;max-width:1040px;margin:auto;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font:600 .95rem var(--display);color:var(--ink);text-decoration:none}
+.logo span{width:34px;height:34px;border-radius:10px;background:var(--brand);color:var(--accent);display:grid;place-items:center;font:700 .9rem Georgia,serif}
+nav{margin-left:auto;display:flex;gap:2px;flex-wrap:wrap}
+nav a{padding:6px 12px;border-radius:999px;text-decoration:none;color:var(--muted);font-weight:500;font-size:.93rem}
+nav a:hover{background:var(--mist);color:var(--ink)}
+section{padding:80px 0 0}
+.hero{background:var(--hero);color:var(--on-hero);padding:88px 0 72px;border-radius:0 0 36px 36px}
+.hero .tag{display:inline-block;background:var(--accent);color:#1D0F33;font-weight:600;font-size:.9rem;padding:5px 14px;border-radius:999px;margin-bottom:22px;transform:rotate(-2deg)}
+.hero p{font-size:1.2rem;color:#D9CCF2;margin-top:22px}
+.btn{display:inline-block;padding:13px 24px;border-radius:12px;font-weight:600;text-decoration:none;background:var(--accent);color:#1D0F33;margin:8px 10px 0 0}
+.btn.alt{background:transparent;color:var(--on-hero);border:1.5px solid #8B76C4}
+.btn.dark{background:var(--brand);color:var(--on-brand)}
+.hero-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}.portrait{display:block;width:100%;max-width:380px;aspect-ratio:1/1;object-fit:cover;justify-self:end;align-self:end;background:radial-gradient(circle at 50% 38%,rgba(122,85,240,.65) 0%,rgba(122,85,240,.28) 42%,transparent 70%);filter:drop-shadow(0 0 22px rgba(169,139,255,.5))}@media(max-width:720px){.hero-grid{grid-template-columns:1fr}.portrait{justify-self:start;max-width:260px}}[data-page]{display:none}[data-page].on{display:block}nav a[aria-current="page"]{background:var(--brand);color:var(--on-brand)}.sub{color:var(--muted);margin-top:12px}
+.two{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;margin-top:32px}
+.list{list-style:none;padding:0;margin:0}
+.list li{padding:14px 0;border-top:1px solid var(--line);color:var(--muted)}
+.list b{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none;margin:14px 0 0}
+.chips li{background:var(--mist);padding:5px 14px;border-radius:999px;font-size:.92rem}
+.chips.o li{background:transparent;border:1.5px solid var(--brand);color:var(--brand);font-weight:500}
+.marq{overflow:hidden;margin-top:56px;border-block:1px solid var(--line);padding:16px 0}
+.track{display:flex;gap:44px;width:max-content;font:500 1rem var(--display);color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){.track{animation:slide 32s linear infinite}@keyframes slide{to{transform:translateX(-50%)}}}
+.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin-top:32px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column}
+.card .cat{color:var(--accent);font-weight:600;font-size:.9rem;margin-bottom:10px}
+.card p{color:var(--muted);font-size:.97rem}
+.big{font:700 1.7rem var(--display);color:var(--brand);margin-top:auto;padding-top:8px}
+.big small{display:block;font:400 .88rem var(--body);color:var(--muted);margin-top:2px}
+.stats{display:flex;gap:24px;margin-top:auto;padding-top:8px;flex-wrap:wrap}.stats .big{margin-top:0;padding-top:0}
+.logos{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.lt{display:inline-flex;align-items:center;gap:9px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:7px 14px 7px 8px;font-weight:600;font-size:.93rem}.lt i{width:26px;height:26px;border-radius:7px;display:grid;place-items:center;color:#fff;font:700 .85rem var(--display);font-style:normal}
+.role{display:grid;grid-template-columns:170px 1fr;gap:24px;padding:28px 0;border-top:1px solid var(--line)}
+.role time{color:var(--muted);font-size:.92rem;font-weight:500}
+.org{color:var(--brand);font-weight:600;margin:4px 0 12px}
+.role ul{margin:0;padding-left:1.1em;color:var(--muted)}.role li{margin-bottom:6px;max-width:66ch}
+.contact{background:var(--brand);color:var(--on-brand);border-radius:28px;padding:48px 32px;margin-top:80px}
+.contact p{max-width:52ch}
+.contact .btn{background:var(--on-brand);color:var(--brand)}
+footer{padding:36px 20px;text-align:center;color:var(--muted);font-size:.92rem}
+@media(max-width:720px){.two{grid-template-columns:1fr;gap:32px}.role{grid-template-columns:1fr;gap:4px}nav{margin-left:0}section{padding-top:64px}}
+#viewer{position:fixed;inset:0;z-index:50;background:rgba(10,5,20,.94);display:flex;flex-direction:column;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+#viewer[hidden]{display:none}
+.vbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 16px;color:#fff;font-weight:600}
+.vbar button{font:600 .9rem var(--body);border-radius:8px;border:1.5px solid #8B76C4;background:transparent;color:#fff;padding:6px 12px;margin-left:6px;cursor:pointer}
+.vstage{flex:1;display:grid;place-items:center;padding:8px;min-height:0}
+.vstage img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px;background:#fff}
+.cover{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-bottom:14px;cursor:pointer;border:1px solid var(--line)}
+.playbtn{font:600 .92rem var(--body);background:var(--brand);color:var(--on-brand);border:0;border-radius:10px;padding:9px 16px;margin-right:14px;cursor:pointer}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<a class="logo" href="#home"><span>JB</span>Jemima Brown</a>
+<nav aria-label="Main"><a href="#home">Home</a><a href="#about">About me</a><a href="#case-studies">Case studies</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<section id="home" data-page="home" class="hero" style="padding-top:88px"><div class="wrap hero-grid"><div>
+<span class="tag">Customer Success Manager</span>
+<h1>Hi, I’m Jemima Brown.</h1>
+<p>I help new customers get set up, get value from the product, and feel looked after the whole way.</p>
+<a class="btn" href="#case-studies">See my case studies</a><a class="btn alt" href="#about">About me</a>
+</div>
+<img class="portrait" alt="Portrait of Jemima Brown" width="640" height="640" src="img/941304022b.webp">
+</div></section>
+
+<main class="wrap">
+
+<section data-page="home" style="padding-top:56px">
+<h2>Where to start</h2>
+<div class="cases">
+<a class="card" href="#about" style="text-decoration:none;color:inherit"><div class="cat">About me</div><h3>How I work with customers</h3><p>My approach to onboarding, issue handling and follow-up, plus my skills and tools.</p></a>
+<a class="card" href="#case-studies" style="text-decoration:none;color:inherit"><div class="cat">Case studies</div><h3>Four Customer Success projects</h3><p>Sunrise Digital Banking, Okonkwo FinTech, Akwete Pay and Brightwell Learning, each with a full presentation.</p></a>
+<a class="card" href="#experience" style="text-decoration:none;color:inherit"><div class="cat">Experience</div><h3>Roles at Fyxer AI, Wellnite and more</h3><p>Onboarding, support and customer success work across SaaS and digital services.</p></a>
+</div>
+</section>
+
+<section id="about" data-page="about">
+<h2>About me</h2>
+<div class="two">
+<div>
+<p>A product only works for a customer once they know how to use it. That’s where I come in. I support users of SaaS and AI products from their first setup call to everyday use, and I stay close until things work.</p>
+<p>I guide customers through accounts, integrations, permissions and workflows. When something breaks, I investigate, record each step, and pass complex cases to Product and Engineering with the detail they need.</p>
+<p>I also notice what customers keep asking. Those questions become FAQs, help articles and onboarding resources, so the next customer finds the answer faster.</p>
+<p>I hold a B.Ed. in English Education from the University of Uyo (2024), and I write support content the same way I talk to customers: plainly and kindly.</p>
+<p><a class="btn" href="https://drive.google.com/file/d/12IwnuAqZhmnAPvhx7KbbW5xnpWW1D6SV/view?usp=sharing" target="_blank" rel="noopener">View my CV</a></p>
+</div>
+<div>
+<h3>What I bring to your team</h3>
+<ul class="list" style="margin-top:14px">
+<li><b>Onboarding that sticks.</b> Calls and follow-ups that clear setup blockers.</li>
+<li><b>Clear issue handling.</b> Troubleshooting, escalation and clean case notes.</li>
+<li><b>Better resources.</b> Recurring questions turned into documentation.</li>
+<li><b>Retention awareness.</b> Proactive follow-up before small problems grow.</li>
+</ul>
+</div></div>
+<div class="stats" style="margin:44px 0 0;gap:36px"><div class="big">150+<small>SMB accounts managed</small></div><div class="big">92%<small>gross retention</small></div><div class="big">95%<small>CSAT</small></div><div class="big">12%<small>churn reduction</small></div></div>
+<div class="cases" style="margin-top:44px">
+<article class="card"><h3>Beyond the job title</h3><p style="margin-top:12px">I explain technical steps in plain language, write help content people can follow, and follow up until each issue is closed. I work remotely with teams in the UK and the US, keep clear case notes so any colleague can pick up where I stopped, and pass on recurring questions so the product and the help guides keep improving.</p></article>
+<article class="card"><h3>Technical capabilities</h3><p style="margin-top:12px">I set up customer accounts, integrations, permissions and workflows, and I keep customer records organised. I use HubSpot to track accounts and spot those that need follow-up, Zapier for simple automations, and Intercom and Slack to manage cases and escalate to Product and Engineering.</p></article>
+</div>
+<h3 style="margin-top:44px">Core skills</h3>
+<ul class="chips"><li>Client onboarding</li><li>Product education</li><li>B2B SaaS support</li><li>Product adoption</li><li>Troubleshooting</li><li>Escalation and case management</li><li>Billing and account support</li><li>Customer feedback</li><li>Churn awareness</li><li>CRM data management</li><li>Process documentation</li><li>Remote collaboration</li></ul>
+<h3 style="margin-top:32px">Technical capabilities</h3>
+<ul class="chips o"><li>Account setup and integrations</li><li>Permissions and settings configuration</li><li>Workflow configuration</li><li>CRM record management</li><li>HubSpot workflows and health scoring</li><li>Zapier automations</li><li>Intercom and Slack case management</li><li>Troubleshooting and escalation</li></ul>
+<h3 style="margin-top:32px">Tools</h3>
+<div class="logos"><span class="lt"><i style="background:#1F8DED">In</i>Intercom</span><span class="lt"><i style="background:#4A154B">S</i>Slack</span><span class="lt"><i style="background:#FF7A59">H</i>HubSpot</span><span class="lt"><i style="background:#FF4A00">Z</i>Zapier</span><span class="lt"><i style="background:#111">N</i>Notion</span><span class="lt"><i style="background:#0C66E4">T</i>Trello</span><span class="lt"><i style="background:#34A853">G</i>Google Workspace</span><span class="lt"><i style="background:#00897B">M</i>Google Meet</span><span class="lt"><i style="background:#00A5B5">C</i>Canva</span><span class="lt"><i style="background:#E0457B">L</i>Lovable</span></div>
+<div class="marq" aria-hidden="true"><div class="track">
+<span>Onboarding</span><span>Adoption</span><span>Troubleshooting</span><span>Escalation</span><span>Retention</span><span>Documentation</span><span>Follow-up</span><span>Onboarding</span><span>Adoption</span><span>Troubleshooting</span><span>Escalation</span><span>Retention</span><span>Documentation</span><span>Follow-up</span>
+</div></div>
+</section>
+
+<section id="case-studies" data-page="home case-studies">
+<h2>Case studies</h2>
+<p class="sub">Four Customer Success projects, each with a diagnosis and a plan.</p>
+<div class="cases">
+<article class="card"><img class="cover" data-deck="sunrise" src="img/3dc899ac70.webp" alt="Title slide of the Sunrise Digital Banking case study"><div class="cat">Banking and fintech</div><h3>Sunrise Digital Banking: customer experience review</h3>
+<p>Just 12% of registered customers were still active after 30 days. Most were lost at identity verification and before the first deposit, while complaints sat unconnected in four channels. We joined onboarding fixes, one feedback process and a journey map into a four-phase roadmap with an owner for each phase.</p>
+<div class="stats"><div class="big">12%<small>still active after 30 days</small></div><div class="big">52.99%<small>drop-off from terms to first deposit</small></div><div class="big">11,350<small>lost at identity verification</small></div></div>
+<p style="margin:14px 0 0"><button type="button" class="playbtn" data-deck="sunrise">Play slides</button></p></article>
+<article class="card"><img class="cover" data-deck="okonkwo" src="img/3a30d42647.webp" alt="Title slide of the Okonkwo FinTech case study"><div class="cat">SaaS</div><h3>Okonkwo FinTech (BukkiBooks): spotting churn early</h3>
+<p>A client stopped using a core feature for five weeks before anyone noticed. We built an early-warning flow: Mixpanel usage data goes through Zapier into HubSpot, which flags a feature unused for 35 days, ranks the account P1 to P3, creates a task and alerts the team on Slack. A person checks every alert before acting.</p>
+<div class="stats"><div class="big">5 weeks<small>of unnoticed feature abandonment</small></div><div class="big">35 days<small>of inactivity triggers a review</small></div><div class="big">3<small>priority tiers, P1 to P3</small></div></div>
+<p style="margin:14px 0 0"><button type="button" class="playbtn" data-deck="okonkwo">Play slides</button></p></article>
+<article class="card"><img class="cover" data-deck="akwete" src="img/d9a7b0f766.webp" alt="Title slide of the Akwete Pay case study"><div class="cat">Payments</div><h3>Akwete Pay: recovering inactive merchants</h3>
+<p>Card volume in Akwete Pay’s Onitsha cluster fell from ₦6.2bn to ₦4.9bn a month as 312 merchants went quiet. Of 40 merchants interviewed, 18 blamed late settlement and only 7 cited a competitor. We proposed fixing settlement, reversals and failures first, then a 90-day, six-step recovery playbook with an owner on every account.</p>
+<div class="stats"><div class="big">21%<small>monthly volume decline</small></div><div class="big">45%<small>of interviewees cited late settlement</small></div><div class="big">78<small>merchants to reactivate in 30 days (proposed target)</small></div></div>
+<p style="margin:14px 0 0"><button type="button" class="playbtn" data-deck="akwete">Play slides</button></p></article>
+<article class="card"><img class="cover" data-deck="brightwell" src="img/6f78b04fc0.webp" alt="Title slide of the Brightwell Learning and Cedar Valley Health case study"><div class="cat">Healthcare SaaS</div><h3>Brightwell Learning x Cedar Valley Health: an account expansion decision</h3>
+<p>Cedar Valley pays $240,000 a year for 2,500 seats and adds two hospitals in January. We priced seats from the training roster, not headcount, and recommended upgrading the 2,500 seats on 1 January, then expanding only on a confirmed roster.</p>
+<div class="stats"><div class="big">$375,000<small>ARR after the upgrade, up from $240,000</small></div><div class="big">156.25%<small>net revenue retention</small></div><div class="big">1,400<small>new nurses to train by June</small></div></div>
+<p style="margin:14px 0 0"><button type="button" class="playbtn" data-deck="brightwell">Play slides</button></p></article>
+</div>
+</section>
+
+<section id="experience" data-page="experience">
+<h2>Experience</h2>
+<div style="margin-top:28px">
+<div class="role"><time>May 2025 to Dec 2025<br>8 months<br>Contract, remote</time><div><h3>Client Onboarding Specialist</h3><div class="org">Fyxer AI (via FYXER People, now Pickle), UK</div>
+<ul><li>Managed a portfolio of 150+ SMB accounts, owning onboarding, activation, retention and renewals end-to-end.</li><li>Onboarded 5 customers per day (25 per week) through structured launch sessions, reducing time-to-first-value to under 3 days.</li><li>Handled 30+ customer chats and emails per day while maintaining 95% CSAT and under 2-hour first response time.</li><li>Drove 92% gross retention by tiering accounts, tracking health scores, and running 1:many onboarding and activation programs.</li><li>Identified expansion signals from usage and outcomes, growing accounts and running save plans for at-risk customers.</li><li>Guided customers through account setup, integrations, permissions, settings and workflow configuration.</li><li>Investigated product and account issues, provided troubleshooting guidance and coordinated complex cases with Product and Engineering.</li><li>Shared recurring customer questions and product challenges as customer feedback to improve onboarding resources, FAQs and internal documentation.</li></ul></div></div>
+<div class="role"><time>Mar 2025 to Apr 2025<br>2 months<br>Contract, remote</time><div><h3>Customer Chat Support Agent</h3><div class="org">Fyxer AI (via FYXER People, now Pickle), UK</div>
+<ul><li>Handled 45 chats per day (225 per week) across live chat and email, resolving onboarding, login, calendar connection, and billing issues.</li><li>Maintained 93% CSAT with an average first response time of 1 minute 40 seconds and average resolution time of 12 minutes.</li><li>Resolved 85% of chats on first contact without escalation, escalating only complex technical issues to Tier 2 with full context.</li><li>Wrote and updated 8 FAQs and help articles on onboarding, calendar connection, billing, and troubleshooting, reducing repeat questions by 18%.</li><li>Flagged recurring product issues and customer feedback to Product and CS teams, contributing to 3 fixes in onboarding flow.</li><li>Followed up on unresolved and pending chats daily, keeping backlog under 5 open chats at end of shift.</li><li>Maintained 98% QA score on chat quality, tone, accuracy, and follow-through.</li><li>Handled cancellation requests and subscription concerns by understanding customer needs and identifying the right next steps to retain customers where possible.</li></ul></div></div>
+<div class="role"><time>Aug 2021 to Nov 2024<br>3 years 4 months<br>Remote</time><div><h3>Patient Support Specialist / Sales Development Manager</h3><div class="org">Wellnite, United States</div>
+<ul><li>Handled 25 inquiries per day across phone, email, and chat, supporting patient intake, scheduling, insurance questions, and follow-ups.</li><li>Booked 10 appointments per week (40 per month) as SDR, with an 80% show rate.</li><li>Managed a team of 3 SDRs, running daily stand-ups, call reviews, and coaching on objection handling and follow-up.</li><li>Hit 98% of monthly booking target and improved team conversion from inquiry to booked appointment by 15%.</li><li>Followed up on no-shows and pending leads within 24 hours, recovering 20% of missed appointments.</li><li>Logged all interactions accurately in CRM, keeping pipeline and patient records 100% up to date.</li><li>Escalated urgent clinical and billing concerns to the right team same-day, maintaining 95% patient satisfaction.</li><li>Progressed from SDR/Appointment Setter responsibilities to Sales Development Manager responsibilities.</li></ul></div></div>
+<div class="role"><time>Apr 2020 to Jul 2023<br>3 years 4 months<br>Remote</time><div><h3>Customer Success Specialist</h3><div class="org">SkillfluenceHQ</div>
+<ul><li>Managed 20 clients at once, owning onboarding, weekly check-ins, renewals, and ongoing support.</li><li>Onboarded 5 clients per month with structured kickoff calls, success plans, and clear 30-day milestones.</li><li>Maintained 88% client retention with 25% repeat business through proactive check-ins and issue resolution.</li><li>Reduced churn by 12% by identifying at-risk clients early and running save plans with tailored support.</li><li>Handled 12 client emails and messages per day, with an average first response time of under 3 hours.</li><li>Collected client feedback and shared weekly insights with the team, contributing to 4 process improvements in onboarding.</li><li>Maintained 96% onboarding completion rate, ensuring clients activated and saw value within the first 2 weeks.</li><li>Used clear, professional communication to build trust and maintain long-term client relationships.</li></ul></div></div>
+<div class="role"><time>2024</time><div><h3>Education</h3><div class="org">University of Uyo</div><ul><li>B.Ed. English Education</li></ul></div></div>
+</div>
+</section>
+
+<section class="contact" id="contact" data-page="contact" style="padding:48px 32px;margin-top:56px">
+<h2>Let’s work together</h2>
+<p style="margin-top:14px">If your customers need a calmer start with your product, send me a message.</p>
+<a class="btn" href="https://mail.google.com/mail/?view=cm&fs=1&to=mimabrown865@gmail.com&su=Hello%20Jemima" target="_blank" rel="noopener">Email me</a><a class="btn" style="background:transparent;color:var(--on-brand);border:1.5px solid var(--on-brand)" href="https://drive.google.com/file/d/12IwnuAqZhmnAPvhx7KbbW5xnpWW1D6SV/view?usp=sharing" target="_blank" rel="noopener">View my CV</a>
+</section>
+</main>
+<footer>© 2026 Jemima Brown · Nigeria</footer>
+<script>
+(function(){
+var pages=['home','about','case-studies','experience','contact'];
+function route(n){
+var h=(typeof n==='string'?n:(location.hash||'#home').slice(1));if(pages.indexOf(h)<0)h='home';
+document.querySelectorAll('[data-page]').forEach(function(el){el.classList.toggle('on',el.getAttribute('data-page').split(' ').indexOf(h)>=0)});
+document.querySelectorAll('nav a').forEach(function(a){if(a.getAttribute('href')==='#'+h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',function(){route()});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;var n=a.getAttribute('href').slice(1);if(pages.indexOf(n)<0)return;e.preventDefault();route(n);try{history.replaceState(null,'','#'+n)}catch(x){}});
+document.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('#cp');if(!c)return;var t='mimabrown865@gmail.com';function ok(){c.textContent='Copied'}function fb(){var r=document.createRange();r.selectNodeContents(document.getElementById('em'));var s=getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand('copy');ok()}catch(x){c.textContent='Select and copy'}}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,fb)}else fb()});
+route();
+})();
+</script>
+<div id="viewer" hidden role="dialog" aria-label="Case study slides"><div class="vbar"><span id="vcount"></span><span><button type="button" data-v="prev">Previous</button><button type="button" id="vplay" data-v="play">Play</button><button type="button" data-v="next">Next</button><button type="button" data-v="full">Full screen</button><button type="button" data-v="close">Close</button></span></div><div class="vstage"><img id="vimg" alt="Case study slide"></div></div>
+<script>
+(function(){
+var D={"sunrise": ["img/58e6fcdf50.webp", "img/ced1695ff0.webp", "img/f89b846037.webp", "img/5b135589b8.webp", "img/dafa76115d.webp", "img/7146110d64.webp", "img/1727e63a4a.webp", "img/b6bd2f69df.webp", "img/4677420da3.webp", "img/15c20bf484.webp", "img/b43051274f.webp", "img/9b38665132.webp", "img/159d5c3320.webp", "img/1a75cf7fce.webp", "img/2a12a48fca.webp", "img/d75f57d6c5.webp", "img/ca9756476f.webp"], "okonkwo": ["img/e5d76b7129.webp", "img/85e27195a9.webp", "img/a1ae7afe29.webp", "img/ea1d9b917e.webp", "img/11696663b3.webp", "img/d6d7e5f34d.webp", "img/2d7679f277.webp", "img/d069499ae5.webp", "img/338f35ad25.webp", "img/c6b454b02a.webp", "img/7c7ab59d0f.webp", "img/d6d4ed2619.webp", "img/ecb00883a0.webp", "img/59e158a986.webp", "img/8283de7379.webp", "img/333a819683.webp", "img/041cb9c85c.webp", "img/d07506cfb3.webp", "img/e7e780b7de.webp"], "akwete": ["img/57e0c85ba8.webp", "img/4189636443.webp", "img/172b212d07.webp", "img/636ed9e4a8.webp", "img/9a3c3efe49.webp", "img/aa360c4cf8.webp", "img/613e18a297.webp", "img/f2c52b1acc.webp", "img/405cc58fe5.webp", "img/0b9161d077.webp", "img/890fd0da5c.webp", "img/e0114f85ad.webp", "img/fa4c852a98.webp", "img/123bdf4120.webp", "img/b8ef19321d.webp", "img/662df775f5.webp", "img/9f4277b779.webp", "img/52e62d9db5.webp"], "brightwell": ["img/cc4975d698.webp", "img/4097dd3160.webp", "img/5361ac4c67.webp", "img/bbec1b588a.webp", "img/9672743390.webp", "img/6bae036bc1.webp", "img/dbdc4be29e.webp", "img/ed26a3097d.webp", "img/f7562c5605.webp", "img/05221229bd.webp", "img/03f9b41a82.webp", "img/a1bb24130f.webp", "img/09472d5e98.webp", "img/570deea4c4.webp", "img/a4ffe42918.webp", "img/bff0891640.webp", "img/8f16aed86b.webp", "img/14715ee049.webp", "img/05326623e3.webp", "img/a6237076d2.webp"]};
+var v=document.getElementById('viewer'),img=document.getElementById('vimg'),cnt=document.getElementById('vcount'),pb=document.getElementById('vplay'),cur=null,i=0,t=null;
+function show(){img.src=D[cur][i];cnt.textContent=(i+1)+' / '+D[cur].length}
+function stop(){if(t){clearInterval(t);t=null}pb.textContent='Play'}
+function open(k){cur=k;i=0;show();v.hidden=false;document.body.style.overflow='hidden'}
+function close(){stop();v.hidden=true;document.body.style.overflow='';try{if(document.fullscreenElement)document.exitFullscreen()}catch(e){}}
+function go(d){i=(i+d+D[cur].length)%D[cur].length;show()}
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-deck]');if(b){open(b.getAttribute('data-deck'));return}var a=e.target.closest&&e.target.closest('[data-v]');if(!a)return;var k=a.getAttribute('data-v');if(k==='close')close();else if(k==='prev'){stop();go(-1)}else if(k==='next'){stop();go(1)}else if(k==='play'){if(t)stop();else{pb.textContent='Pause';t=setInterval(function(){go(1)},4500)}}else if(k==='full'){try{v.requestFullscreen()}catch(x){}}});
+document.addEventListener('keydown',function(e){if(v.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowRight'){stop();go(1)}if(e.key==='ArrowLeft'){stop();go(-1)}});
+})();
+</script>
+</body>
+</html>
